@@ -1,3 +1,7 @@
+## v1.1.0 (2026-12-15)
+
+- update dependancies & add videdash icons
+
 ## v1.0.6 (2026-10-12)
 
 
