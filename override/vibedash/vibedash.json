@@ -1,0 +1,18 @@
+{
+  "iconDefinitions": {
+    "folder-vibedash": {
+      "iconPath": "./icons/folders/folder-vibedash.svg"
+    },
+    "json-vibedash": {
+      "iconPath": "./icons/files/json-vibedash.svg"
+    }
+  },
+  "fileExtensions": {},
+  "fileNames": {
+    "lexicon.json": "json-vibedash"
+  },
+  "languageIds": {},
+  "folderNames": {
+    ".vdash": "folder-vibedash"
+  }
+}

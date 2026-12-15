@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <title>gemini-svg (2).svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M5 4 C3.343 4 2 5.343 2 7 L2 17 C2 18.657 3.343 20 5 20 L13 20 L13 18 L5 18 C4.448 18 4 17.552 4 17 L4 7 C4 6.448 4.448 6 5 6 L7.784 6 C8.015 6 8.24 6.08 8.419 6.227 L10.812 8.193 C11.349 8.634 12.022 8.875 12.716 8.875 L19 8.875 C19.552 8.875 20 9.323 20 9.875 L20 13.72 L22 13.72 L22 9.875 C22 8.218 20.657 6.875 19 6.875 L12.716 6.875 C12.485 6.875 12.26 6.795 12.081 6.648 L9.688 4.682 C9.151 4.241 8.478 4 7.784 4 Z" fill="#64748b" fill-rule="evenodd"/>
+    <g>
+      <polygon points="16.111,16.944 21.691,16.944 21.691,18.804 16.111,18.804 16.111,16.944" fill="#505050" stroke="#252525" stroke-width="0.68" stroke-linejoin="round"/>
+      <polygon points="15.833,16.647 21.413,16.647 21.413,18.507 15.833,18.507 15.833,16.647" fill="#fe8922" stroke="#fd7600" stroke-width="0.68" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
