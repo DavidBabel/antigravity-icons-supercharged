@@ -1,3 +1,8 @@
+## v1.1.1 (2026-12-15)
+
+- fix vibedash metadata in icons
+- fix changelog
+
 ## v1.1.0 (2026-12-15)
 
 - update dependancies & add vibedash icons
