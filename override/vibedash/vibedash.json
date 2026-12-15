@@ -4,7 +4,7 @@
       "iconPath": "./icons/folders/folder-vibedash.svg"
     },
     "json-vibedash": {
-      "iconPath": "./icons/files/json-vibedash.svg"
+      "iconPath": "./icons/files/file-json-vibedash.svg"
     }
   },
   "fileExtensions": {},
