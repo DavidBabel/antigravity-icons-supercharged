@@ -1,18 +1,10 @@
 ## v1.1.0 (2026-12-15)
 
-- update dependancies & add videdash icons
-
-## v1.0.6 (2026-10-12)
-
-
+- update dependancies & add vibedash icons
 
 ## v1.0.5 (2026-10-12)
 
 - add agentignore & smaller icons
-
-## v1.0.4 (2026-10-12)
-
-
 
 ## v1.0.3 (2026-09-27)
 
